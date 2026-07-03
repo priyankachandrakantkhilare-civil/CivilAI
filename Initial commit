@@ -1,0 +1,64 @@
+# CivilAI - AI Assistant for Civil Engineers
+
+**Created by:** Priyanka Chandrankant Khilare
+
+---
+
+### Live Demo
+**[Try CivilAI Here →](https://poe.com/CivilAI)**
+
+A smart **no-code AI tool** designed to assist civil engineers with:
+
+- Material Quantity Takeoff
+- Cost Estimation
+- Safety Checklists
+- Preliminary Planning Suggestions
+
+---
+
+## ✨ Features
+
+- **Material Estimation** (Concrete, Steel, Brickwork, etc.)
+- **Cost Breakdown** using realistic market rates
+- **IS Code based Safety & Quality Checklists**
+- **Practical Design Suggestions**
+- Professional formatted outputs
+
+---
+
+## 🛠 Technology Stack
+
+- **AI Model**: Claude-Opus-4.6 (via Poe.com)
+- **Development**: Advanced Prompt Engineering (No-Code)
+- **Interface**: Public Chatbot
+
+---
+
+## How to Use
+
+1. Visit → [https://poe.com/CivilAI](https://poe.com/CivilAI)
+2. Enter your project details (plot size, floors, building type, soil type)
+3. Get instant estimations and checklists
+
+---
+
+## 📁 Repository Contents
+- `README.md` → Project Overview
+- `prompts/` → System prompt used
+- `demos/` → Screenshots of usage
+- `docs/` → Full project report (to be added)
+
+---
+
+## ⚠️ Disclaimer
+> This AI tool is meant for **preliminary estimation and planning purposes only**. All structural designs, calculations, and quantities must be verified and certified by a licensed structural engineer.
+
+---
+
+## 👤 About the Author
+**Priyanka Chandrankant Khilare**  
+Civil Engineer | AI Enthusiast in Construction Technology
+
+---
+
+**Project built to demonstrate practical application of AI in Civil Engineering**
